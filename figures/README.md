@@ -1,0 +1,16 @@
+# TRACE-EDU — Scientific figure package
+
+This package contains seven main manuscript figures and five supplementary multipanel figures. Each figure is provided as a vector PDF, editable text-preserving SVG, and high-resolution 450-dpi PNG. The figure index provides actual panel captions and source mappings; use these captions when integrating figures into the manuscript. The contact sheet is a review aid, not a submission figure.
+
+## Evidence and design
+Source: OULAD Phase V final evidence lock SHA-256 eda0c917c399e75512a087fdffa0ea724a1a9eb2719360f1144d80adc590d8c2. The underlying archived CSVs in Source_data are aggregate experimental outputs. Curve coordinates, probability histograms, cutoff counts, and paired classification transitions are derived from archived Phase IV predictions (seed 42). PR curve coordinates are deterministically downsampled for display (at most 500 per curve); reported AP comes from exact saved metric values, not from these rendered curves. Methodological diagrams are schematic; they do not portray measured event densities. No raw OULAD data, individual student identifiers, or individual prediction files are included.
+
+The main and supplementary figures correspond to the planned numbering. Some draft placeholder panels have been replaced with evidence-supported panels where the necessary event-level, bootstrap-draw, or provenance data were unavailable. See Figure_index.csv for exact panel assignments and interpretations. The study does not establish universal superiority, fair allocation, external validation, or full independent retraining. The primary comparison uses B08 selected during development; B05 is the observed primary AP leader and B04 the secondary AP leader. The historical-to-corrected comparison is descriptive across differing reconstruction conditions, not a causal paired contrast; separate paired panels provide matched contrasts. Confidence intervals are archived pointwise student-cluster intervals. The primary superiority indicator incorporates the Holm-adjusted one-sided test and prespecified recall margin.
+
+The archived strict feature registry contains **18** activity-type columns, not 19; the strict feature grouping is 12 static + 12 engagement + 18 resource-type + 6 submission + 3 obligations + 2 recency + 1 intensity = 54. Six score-proxy columns bring the augmented representation to 60. Correct Supplementary Table S5 and its prose accordingly.
+
+## Regeneration
+Run python render_figures.py in the extracted folder using Python with numpy, pandas, matplotlib and scikit-learn installed. Supplied aggregate Source_data tables make regeneration independent of access to the original private prediction archive. Original raw-file paths in the script are optional for re-deriving the aggregate inputs in the original execution environment. This is a private manuscript deliverable; confirm repository licensing and aggregate disclosure policies before a public upload.
+
+## Formats
+Use PDF or SVG for vector artwork; PNG files carry 450-dpi metadata. The figure canvases are deliberately multi-column sized. Resize proportionally and verify legibility and journal-specific artwork specifications after manuscript layout.

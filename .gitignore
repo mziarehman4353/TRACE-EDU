@@ -1,0 +1,12 @@
+*.csv.gz
+*.zip
+*.pkl
+*.pt
+*.pth
+*.ckpt
+.env
+__pycache__/
+.ipynb_checkpoints/
+cache/
+raw_data/
+private_evidence/

@@ -1,0 +1,7 @@
+population,window,before,kept,students,excluded_missing_registration,excluded_after_registration,excluded_known_withdrawal,uncertain_withdrawal,positive_rate,cutoff_min,cutoff_max,grade_proxy_available
+development,relative20,11692,9940,9842,13,3,1736,3.0,0.4223340040241449,48,54,8387
+target_blind,relative20,19064,15198,14110,27,5,3834,,,47,54,12751
+development,28,11692,10187,10078,13,5,1487,3.0,0.43643859821340925,28,28,7698
+target_blind,28,19064,15718,14525,27,9,3310,,,28,28,11185
+development,56,11692,9887,9791,13,2,1790,3.0,0.4191362395064226,56,56,8472
+target_blind,56,19064,15085,14017,27,5,3947,,,56,56,12928

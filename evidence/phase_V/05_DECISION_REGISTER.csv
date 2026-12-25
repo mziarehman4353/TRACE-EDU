@@ -1,0 +1,13 @@
+decision_id,topic,gate,evidence,action_and_limitation
+D01,Phase I integrity,GO_CLOSED,18 checksums; previous 43 model metrics replay and 21 intervals verified,"Preserve original ZIP, do not change scores; display-unit correction only"
+D02,Literature design,GO_BOUNDED,Targeted web/publisher screening through 2026-12-25,"18 retained source records including dataset and excluded items; not PRISMA/exhaustive, no global novelty or all-scores claim"
+D03,Primary estimand,GO,Risk from first 20% course progress among registered and not observably withdrawn,Fail/Withdrawn versus Pass/Distinction; enrolment row; student-disjoint
+D04,Strict availability,GO,Submission timestamps are not grade-release timestamps,Primary score-free; score-informed proxy sensitivity clearly labeled. Do not claim observed grades at cutoff
+D05,Model eligibility,GO,"16 non-candidate methods including no-skill, constituent and ablation baselines",No exact literature replications unless verified identical code/protocol; no heavy GNN/federated learning
+D06,Originality,HOLD,"Already published stacking, adaptive weighting, SHAP, fairness, temporal validation, risk sets",One testable availability-aware candidate conditional on validation gains; no novelty claim until demonstrated; retire if unsupported
+D07,Outer confirmation,GO_WITH_LIMITATION,"Phase I used all presentations, cannot claim pristine holdout","Phase III 2013 development, reserve 2014 target labels; group purge target student IDs; Phase IV chronology completion check, 2014J main, 2014B secondary only if eligibility holds"
+D08,Additional dataset,HOLD_CONDITIONAL,KDD15 endpoint is inactivity not final academic noncompletion; access/license not authenticated,"Phase IV may audit task-specific external data; if not genuinely comparable, explicitly report single-dataset limitation, no fake transfer"
+D09,Phase I unresolved superiority,CARRY_FORWARD,02/04 gains uncertain; 01 recall slightly lower; 03 feature dominates,"Phase III matched controlled evaluations; Phase IV evaluate once, preserve contrary results"
+D10,Scientific claims,GO_CONDITIONAL,"All source scores are contextual, current benchmark not globally exhaustive","Report all comparator results; if no gain, empirical benchmark manuscript; do not treat failure as reason for repeated tuning"
+D11,Report unit bug,RESOLVED_DISPLAY_ONLY,Phase I professor report multiplied feature_gain_pp by 100 twice,04 correction reads original CSV; preserve archive unchanged
+D12,Resource cap,GO,"CPU-only free Colab; approximately 2–4 hours budget requested as planning ceiling, hardware dependent","Use cached features, predictions, fit checkpoints; bound expensive search; disclose missing runs; no paid compute"

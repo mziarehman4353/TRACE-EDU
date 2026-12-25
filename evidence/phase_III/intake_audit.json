@@ -1,0 +1,19 @@
+{
+  "raw_enrolments": 32593,
+  "raw_click_rows": 10655280,
+  "target_students_id_only": 17259,
+  "target_id_hash": "6d44cbeb536b35fd10b0b225c1fa9c2eab44484b7bbd217da354791e11d1a74d",
+  "development_students_after_purge": 11526,
+  "development_id_hash": "eab8bb2252170323bc2214b0fe272cc97a7ec46420c04a1c2142c88c8240dce7",
+  "development_enrolments": 11692,
+  "purged_development_enrolments": 1837,
+  "target_label_access": "not retained, consulted, summarized, or evaluated; studentInfo filtered by presentation before dataframe construction",
+  "dev_presentations": [
+    "2013B",
+    "2013J"
+  ],
+  "reserved_presentations": [
+    "2014B",
+    "2014J"
+  ]
+}

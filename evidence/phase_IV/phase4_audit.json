@@ -1,0 +1,19 @@
+{
+  "status": "PHASE_IV_COMPLETE",
+  "conditions_expected": 112,
+  "conditions_complete": 112,
+  "metric_conditions": 112,
+  "primary_comparisons": 15,
+  "primary_ap_superiority": 10,
+  "primary_accuracy_ci_positive": 7,
+  "all_primary_ap_superiority": false,
+  "all_primary_accuracy_ci_positive": false,
+  "selected": "B08",
+  "retired": "C01",
+  "stack": "B15 comparator",
+  "prior_phase1_exposure": true,
+  "external_validation": "NOT_ESTABLISHED: no authenticated endpoint-equivalent external cohort",
+  "temporal_label_availability": "course end plus 30-day proxy; exact publication timestamps unavailable",
+  "publication_ready": false,
+  "phase5": "Audit and manuscript; no further target-driven fitting."
+}

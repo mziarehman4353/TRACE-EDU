@@ -1,0 +1,17 @@
+cohort,decision,strict,proxy,n
+2014J,prediction,0,0,5277
+2014J,prediction,0,1,1023
+2014J,prediction,1,0,451
+2014J,prediction,1,1,2161
+2014J,alert20,0,0,6519
+2014J,alert20,0,1,610
+2014J,alert20,1,0,610
+2014J,alert20,1,1,1173
+2014B,prediction,0,0,1628
+2014B,prediction,0,1,212
+2014B,prediction,1,0,1047
+2014B,prediction,1,1,3399
+2014B,alert20,0,0,4858
+2014B,alert20,0,1,170
+2014B,alert20,1,0,170
+2014B,alert20,1,1,1088

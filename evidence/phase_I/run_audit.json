@@ -1,0 +1,35 @@
+{
+  "status": "PASS_COMPLETE_MATCHED_PROTOCOL",
+  "expected": {
+    "01_corrected": 10,
+    "02": 3,
+    "03": 10,
+    "04": 10,
+    "01_diagnostic_mixed_rows": 5,
+    "01_diagnostic_grouped_rows": 5
+  },
+  "actual": {
+    "01_corrected": 10,
+    "01_diagnostic_grouped_rows": 5,
+    "01_diagnostic_mixed_rows": 5,
+    "02": 3,
+    "03": 10,
+    "04": 10
+  },
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "seeds04": [
+    42,
+    123,
+    2024,
+    2025,
+    2026
+  ],
+  "python": "3.13.18",
+  "pandas": "2.2.3",
+  "numpy": "2.4.6",
+  "sklearn": "1.6.1",
+  "lightgbm": "4.6.0",
+  "tensorflow": "2.22.0",
+  "source": "data/oulad.zip"
+}

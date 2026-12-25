@@ -1,0 +1,13 @@
+benchmark,historical_method,accuracy,source,limitation
+1,"Kaggle ExtraTrees, 20%, mixed submission rows",0.994282,01 cell 106,leakage
+1,"Prior ExtraTrees, mixed submission rows",0.9935,ours cell 19,leakage
+1,"Prior ExtraTrees, separated students",0.7434,ours cell 19,unmatched
+1,"Prior stack, separated students, submission weighted",0.7672,ours cell 21,unmatched
+1,"Prior stack, enrolment weighted",0.7987,ours cell 21,unmatched
+2,Kaggle tuned random forest,0.9,02 cell 127 (rounded),target-derived dropout
+2,Prior stack,0.9462,ours cell 17,unequal features
+3,Kaggle SVC,0.7754256787850897,03 cell 384,unequal features
+3,Prior stack,0.9389,ours cell 17,unequal features
+4,Kaggle neural model1,0.9474747474747476,04 cell 62 confusion matrix,test early stopping
+4,Kaggle neural model2 (best),0.9494949494949496,04 cell 65 confusion matrix,test early stopping
+4,Prior stack,0.9543,ours cell 17,"single run, unequal inputs"

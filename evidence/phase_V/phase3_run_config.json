@@ -1,0 +1,168 @@
+{
+  "lock_sha": "799485bfbd72b7a9f1daf243fc5c0a074ef0abe71991b721d1435d434d480fd4",
+  "data_sha": "b344faabbf728c2fec93913127813391d259b959aa283de715db51b2c0eaa81b",
+  "phase1_raw_byte_match": true,
+  "module_hashes": {
+    "phase3_features.py": "022ed85c498f9a938049b82076b6fef66b30cfe9840055d05c0c5c5259f9bcda",
+    "phase3_engine.py": "394b5a7ad62a3470ea570081a7e5b97125c577ae4d8835d99845b1d3faf7f311"
+  },
+  "seed": 42,
+  "outer_folds": 3,
+  "inner_folds": 3,
+  "grid": {
+    "B00": [
+      {}
+    ],
+    "B01": [
+      {
+        "C": 1.0
+      },
+      {
+        "C": 0.1
+      }
+    ],
+    "B02": [
+      {
+        "min_samples_leaf": 15,
+        "min_samples_split": 10,
+        "max_features": 8
+      }
+    ],
+    "B03": [
+      {
+        "n_estimators": 300,
+        "min_samples_leaf": 2
+      }
+    ],
+    "B04": [
+      {
+        "n_estimators": 300,
+        "min_samples_leaf": 2,
+        "max_features": 0.4
+      }
+    ],
+    "B05": [
+      {
+        "n_estimators": 100,
+        "learning_rate": 0.05,
+        "max_depth": 3
+      },
+      {
+        "n_estimators": 150,
+        "learning_rate": 0.05,
+        "max_depth": 2
+      }
+    ],
+    "B06": [
+      {
+        "max_iter": 300,
+        "learning_rate": 0.04,
+        "l2_regularization": 2.0
+      },
+      {
+        "max_iter": 150,
+        "learning_rate": 0.05,
+        "l2_regularization": 2.0
+      }
+    ],
+    "B07": [
+      {
+        "n_estimators": 600,
+        "learning_rate": 0.02,
+        "num_leaves": 31,
+        "subsample": 0.8,
+        "subsample_freq": 1,
+        "colsample_bytree": 0.7,
+        "min_child_samples": 30
+      },
+      {
+        "n_estimators": 300,
+        "learning_rate": 0.04,
+        "num_leaves": 15,
+        "subsample": 0.8,
+        "subsample_freq": 1,
+        "colsample_bytree": 0.7,
+        "min_child_samples": 30
+      }
+    ],
+    "B08": [
+      {
+        "n_estimators": 200,
+        "max_depth": 4,
+        "learning_rate": 0.05,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8
+      }
+    ],
+    "B09": [
+      {
+        "gamma": "auto",
+        "C": 1.0
+      }
+    ],
+    "B10": [
+      {
+        "max_iter": 1000,
+        "tol": 0.001,
+        "loss": "hinge"
+      }
+    ],
+    "B11": [
+      {
+        "hidden": [
+          32,
+          16
+        ],
+        "dropout": 0.2,
+        "epochs": 35,
+        "patience": 5,
+        "lr": 0.001
+      }
+    ],
+    "B12": [
+      {
+        "hidden": 16,
+        "dropout": 0.2,
+        "epochs": 30,
+        "patience": 5,
+        "lr": 0.001
+      }
+    ],
+    "B13": [
+      {
+        "hidden": 16,
+        "dropout": 0.2,
+        "epochs": 30,
+        "patience": 5,
+        "lr": 0.001
+      }
+    ]
+  },
+  "retro_rf": {
+    "n_estimators": 100,
+    "max_depth": 30,
+    "min_samples_split": 50
+  },
+  "retro_nn": {
+    "hidden": [
+      5,
+      3
+    ],
+    "dropout": 0.5,
+    "epochs": 2000,
+    "patience": 25,
+    "lr": 0.001,
+    "batch": 32
+  },
+  "sensitivities": true,
+  "retrospective": true,
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "sklearn": "1.6.1",
+    "scipy": "1.16.3",
+    "lightgbm": "4.6.0",
+    "xgboost": "3.4.1",
+    "torch": "2.14.1+cpu"
+  }
+}

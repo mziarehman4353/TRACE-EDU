@@ -1,0 +1,174 @@
+{
+  "primary_selected": "B08",
+  "strongest_single": "B08",
+  "primary_stack_status": "retired_as_superiority_candidate_comparator_retained",
+  "proxy_best_non_candidate": "B08",
+  "proxy_C01_status": "retire_or_incomplete",
+  "strict_params": {
+    "B00": {},
+    "B01": {
+      "C": 0.1
+    },
+    "B02": {
+      "max_features": 8,
+      "min_samples_leaf": 15,
+      "min_samples_split": 10
+    },
+    "B03": {
+      "min_samples_leaf": 2,
+      "n_estimators": 300
+    },
+    "B04": {
+      "max_features": 0.4,
+      "min_samples_leaf": 2,
+      "n_estimators": 300
+    },
+    "B05": {
+      "learning_rate": 0.05,
+      "max_depth": 2,
+      "n_estimators": 150
+    },
+    "B06": {
+      "l2_regularization": 2.0,
+      "learning_rate": 0.05,
+      "max_iter": 150
+    },
+    "B07": {
+      "colsample_bytree": 0.7,
+      "learning_rate": 0.04,
+      "min_child_samples": 30,
+      "n_estimators": 300,
+      "num_leaves": 15,
+      "subsample": 0.8,
+      "subsample_freq": 1
+    },
+    "B08": {
+      "colsample_bytree": 0.8,
+      "learning_rate": 0.05,
+      "max_depth": 4,
+      "n_estimators": 200,
+      "subsample": 0.8
+    },
+    "B09": {
+      "C": 1.0,
+      "gamma": "auto"
+    },
+    "B10": {
+      "loss": "hinge",
+      "max_iter": 1000,
+      "tol": 0.001
+    },
+    "B11": {
+      "dropout": 0.2,
+      "epochs": 35,
+      "hidden": [
+        32,
+        16
+      ],
+      "lr": 0.001,
+      "patience": 5
+    },
+    "B12": {
+      "dropout": 0.2,
+      "epochs": 30,
+      "hidden": 16,
+      "lr": 0.001,
+      "patience": 5
+    },
+    "B13": {
+      "dropout": 0.2,
+      "epochs": 30,
+      "hidden": 16,
+      "lr": 0.001,
+      "patience": 5
+    }
+  },
+  "proxy_params": {
+    "B00": {},
+    "B01": {
+      "C": 0.1
+    },
+    "B02": {
+      "max_features": 8,
+      "min_samples_leaf": 15,
+      "min_samples_split": 10
+    },
+    "B03": {
+      "min_samples_leaf": 2,
+      "n_estimators": 300
+    },
+    "B04": {
+      "max_features": 0.4,
+      "min_samples_leaf": 2,
+      "n_estimators": 300
+    },
+    "B05": {
+      "learning_rate": 0.05,
+      "max_depth": 2,
+      "n_estimators": 150
+    },
+    "B06": {
+      "l2_regularization": 2.0,
+      "learning_rate": 0.05,
+      "max_iter": 150
+    },
+    "B07": {
+      "colsample_bytree": 0.7,
+      "learning_rate": 0.04,
+      "min_child_samples": 30,
+      "n_estimators": 300,
+      "num_leaves": 15,
+      "subsample": 0.8,
+      "subsample_freq": 1
+    },
+    "B08": {
+      "colsample_bytree": 0.8,
+      "learning_rate": 0.05,
+      "max_depth": 4,
+      "n_estimators": 200,
+      "subsample": 0.8
+    },
+    "B09": {
+      "C": 1.0,
+      "gamma": "auto"
+    },
+    "B10": {
+      "loss": "hinge",
+      "max_iter": 1000,
+      "tol": 0.001
+    },
+    "B11": {
+      "dropout": 0.2,
+      "epochs": 35,
+      "hidden": [
+        32,
+        16
+      ],
+      "lr": 0.001,
+      "patience": 5
+    },
+    "B12": {
+      "dropout": 0.2,
+      "epochs": 30,
+      "hidden": 16,
+      "lr": 0.001,
+      "patience": 5
+    },
+    "B13": {
+      "dropout": 0.2,
+      "epochs": 30,
+      "hidden": 16,
+      "lr": 0.001,
+      "patience": 5
+    }
+  },
+  "base_order": [
+    "B03",
+    "B04",
+    "B06",
+    "B07"
+  ],
+  "decision_rule": "mean outer AP; tie lower logloss then complexity; C01 strict duplicate excluded; proxy gate requires non-worse accuracy and alert recall",
+  "scope": "development selection; not evidence of generalization or novelty",
+  "run_key": "da6ca98f487b372227d25b58d88f0db88d8deb052557ed972a667b061f9802da"
+}

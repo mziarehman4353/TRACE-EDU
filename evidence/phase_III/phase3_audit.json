@@ -1,0 +1,16 @@
+{
+  "status": "PHASE_III_COMPLETE_DEVELOPMENT",
+  "primary_selected": "B08",
+  "strongest_single": "B08",
+  "proxy_C01_status": "retire_or_incomplete",
+  "completed": 135,
+  "expected": 135,
+  "missing": 0,
+  "metric_replay": 135,
+  "raw_byte_match": true,
+  "student_overlap_clean": 0,
+  "target_label_evaluation": false,
+  "preexisting_phase1_exposure": true,
+  "phase4_external_validation": "conditional; different endpoint must not be conflated",
+  "holdout_status": "reserved from this development phase, not pristine due to Phase I exposure"
+}

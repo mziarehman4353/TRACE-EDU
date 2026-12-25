@@ -1,0 +1,2 @@
+primary_selected,strongest_single,primary_stack_status,proxy_best_non_candidate,proxy_C01_status,decision_rule,scope,run_key
+B08,B08,retired_as_superiority_candidate_comparator_retained,B08,retire_or_incomplete,mean outer AP; tie lower logloss then complexity; C01 strict duplicate excluded; proxy gate requires non-worse accuracy and alert recall,development selection; not evidence of generalization or novelty,da6ca98f487b372227d25b58d88f0db88d8deb052557ed972a667b061f9802da

@@ -1,0 +1,18 @@
+id,method,eligibility,reason,comparison_contract
+B00,Prevalence/majority,mandatory,sanity and no-skill benchmark,all
+B01,Logistic regression,mandatory,Locked eligible model family,same feature matrix
+B02,Decision tree,mandatory,Kaggle03,same feature matrix
+B03,Random forest,mandatory,Kaggle02/03,same feature matrix
+B04,ExtraTrees,mandatory,Kaggle01; original stack component,same feature matrix
+B05,GradientBoostingClassifier,mandatory,closest comparator,same feature matrix
+B06,HistogramGradientBoosting,mandatory,original stack component,same feature matrix
+B07,LightGBM,mandatory,original stack component,same feature matrix
+B08,XGBoost,mandatory,Locked eligible model family,same feature matrix
+B09,SVC with source-compatible scaling,mandatory,Kaggle03,same feature matrix; bounded CPU cost
+B10,SGD classifier,mandatory,Kaggle03,same feature matrix
+B11,Small neural MLP,mandatory,Kaggle04 architecture for exact Phase I retrospective task; for common early task,same tabular information; separate validation
+B12,Small LSTM,mandatory subject to documented dependency/runtime availability,earlier sequence model,weekly sequence from same temporal events; use static features consistently or report separate representation
+B13,Small TCN,mandatory subject to documented dependency/runtime availability,chronological sequence model,same weekly information as LSTM
+B14,Uniform mean of four Phase I base probabilities,mandatory,architecture ablation,same fold-fitted base models
+B15,Phase I logistic stacking,mandatory,existing candidate; stacking precedent,"same folds, fit preprocessors and meta learner within train"
+C01,Availability-aware approach (one candidate),development conditional,"structural missingness evaluation, not claim of global novelty",score-free predictor plus grade-informed predictor; gate based exclusively on documented availability; compare with fixed mask / score-free and simple stack

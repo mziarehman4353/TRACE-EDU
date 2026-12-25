@@ -1,0 +1,238 @@
+{
+  "version": "IV_1.0",
+  "phase3_sha": "18689b95e90980e08f0de8af9a3698a18317c2539826de4b302fc397055f055a",
+  "raw_tables": [
+    {
+      "table": "assessments",
+      "bytes": 8200,
+      "sha256": "8cc738fb88ad760571d6f2a23059bfee0ffcae3bcd830514c9cbd5c6d5a046f1"
+    },
+    {
+      "table": "courses",
+      "bytes": 526,
+      "sha256": "4f16eee7454b15e109b0a21a0e43be820e6846ed6f9301bb7feb5ab5ad737a75"
+    },
+    {
+      "table": "studentAssessment",
+      "bytes": 5690310,
+      "sha256": "fd5320786328d05af841ee7dd4b5871b9dada3b9fe9d6a3642b2f42635510a6e"
+    },
+    {
+      "table": "studentInfo",
+      "bytes": 3461652,
+      "sha256": "7e6f3e474a5eee00639d2a414a6c7e928745823c2d2c2563ca1780145f99b0d6"
+    },
+    {
+      "table": "studentRegistration",
+      "bytes": 1109984,
+      "sha256": "0d32676285372aaf2e7a80304e5b274b4fba24313e2ca4c04317225e1ec90170"
+    },
+    {
+      "table": "studentVle",
+      "bytes": 453836331,
+      "sha256": "52668253d876c5becbcb72185977152700cecab2942aca807fecc3dd54b937f0"
+    },
+    {
+      "table": "vle",
+      "bytes": 260126,
+      "sha256": "d1b28303dea802ad87b4484e1196e878e06824850b9a4fe8aa34693439fe87e9"
+    }
+  ],
+  "params": {
+    "primary_selected": "B08",
+    "strongest_single": "B08",
+    "primary_stack_status": "retired_as_superiority_candidate_comparator_retained",
+    "proxy_best_non_candidate": "B08",
+    "proxy_C01_status": "retire_or_incomplete",
+    "strict_params": {
+      "B00": {},
+      "B01": {
+        "C": 0.1
+      },
+      "B02": {
+        "max_features": 8,
+        "min_samples_leaf": 15,
+        "min_samples_split": 10
+      },
+      "B03": {
+        "min_samples_leaf": 2,
+        "n_estimators": 300
+      },
+      "B04": {
+        "max_features": 0.4,
+        "min_samples_leaf": 2,
+        "n_estimators": 300
+      },
+      "B05": {
+        "learning_rate": 0.05,
+        "max_depth": 2,
+        "n_estimators": 150
+      },
+      "B06": {
+        "l2_regularization": 2.0,
+        "learning_rate": 0.05,
+        "max_iter": 150
+      },
+      "B07": {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.04,
+        "min_child_samples": 30,
+        "n_estimators": 300,
+        "num_leaves": 15,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      "B08": {
+        "colsample_bytree": 0.8,
+        "learning_rate": 0.05,
+        "max_depth": 4,
+        "n_estimators": 200,
+        "subsample": 0.8
+      },
+      "B09": {
+        "C": 1.0,
+        "gamma": "auto"
+      },
+      "B10": {
+        "loss": "hinge",
+        "max_iter": 1000,
+        "tol": 0.001
+      },
+      "B11": {
+        "dropout": 0.2,
+        "epochs": 35,
+        "hidden": [
+          32,
+          16
+        ],
+        "lr": 0.001,
+        "patience": 5
+      },
+      "B12": {
+        "dropout": 0.2,
+        "epochs": 30,
+        "hidden": 16,
+        "lr": 0.001,
+        "patience": 5
+      },
+      "B13": {
+        "dropout": 0.2,
+        "epochs": 30,
+        "hidden": 16,
+        "lr": 0.001,
+        "patience": 5
+      }
+    },
+    "proxy_params": {
+      "B00": {},
+      "B01": {
+        "C": 0.1
+      },
+      "B02": {
+        "max_features": 8,
+        "min_samples_leaf": 15,
+        "min_samples_split": 10
+      },
+      "B03": {
+        "min_samples_leaf": 2,
+        "n_estimators": 300
+      },
+      "B04": {
+        "max_features": 0.4,
+        "min_samples_leaf": 2,
+        "n_estimators": 300
+      },
+      "B05": {
+        "learning_rate": 0.05,
+        "max_depth": 2,
+        "n_estimators": 150
+      },
+      "B06": {
+        "l2_regularization": 2.0,
+        "learning_rate": 0.05,
+        "max_iter": 150
+      },
+      "B07": {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.04,
+        "min_child_samples": 30,
+        "n_estimators": 300,
+        "num_leaves": 15,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      "B08": {
+        "colsample_bytree": 0.8,
+        "learning_rate": 0.05,
+        "max_depth": 4,
+        "n_estimators": 200,
+        "subsample": 0.8
+      },
+      "B09": {
+        "C": 1.0,
+        "gamma": "auto"
+      },
+      "B10": {
+        "loss": "hinge",
+        "max_iter": 1000,
+        "tol": 0.001
+      },
+      "B11": {
+        "dropout": 0.2,
+        "epochs": 35,
+        "hidden": [
+          32,
+          16
+        ],
+        "lr": 0.001,
+        "patience": 5
+      },
+      "B12": {
+        "dropout": 0.2,
+        "epochs": 30,
+        "hidden": 16,
+        "lr": 0.001,
+        "patience": 5
+      },
+      "B13": {
+        "dropout": 0.2,
+        "epochs": 30,
+        "hidden": 16,
+        "lr": 0.001,
+        "patience": 5
+      }
+    },
+    "base_order": [
+      "B03",
+      "B04",
+      "B06",
+      "B07"
+    ],
+    "decision_rule": "mean outer AP; tie lower logloss then complexity; C01 strict duplicate excluded; proxy gate requires non-worse accuracy and alert recall",
+    "scope": "development selection; not evidence of generalization or novelty",
+    "run_key": "da6ca98f487b372227d25b58d88f0db88d8deb052557ed972a667b061f9802da"
+  },
+  "seeds": [
+    42,
+    73,
+    109,
+    137,
+    173
+  ],
+  "seed": 42,
+  "boot": 1000,
+  "permutations": 999,
+  "recall_margin": 0.02,
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "sklearn": "1.6.1",
+    "scipy": "1.16.3",
+    "lightgbm": "4.6.0",
+    "xgboost": "3.4.1",
+    "torch": "2.14.1+cpu"
+  },
+  "chronological_assumption": "latest possible month start + module length + 30-day buffer <= earliest target cutoff",
+  "primary": "strict20_2014J",
+  "secondary": "strict20_2014B"
+}

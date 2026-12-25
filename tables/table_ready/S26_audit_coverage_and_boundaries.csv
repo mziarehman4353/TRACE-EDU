@@ -1,0 +1,12 @@
+check,value
+phase4_sha256,"""8d54c8fcde844cc2c5362428cc44d8b4da31c7e0d35f2b96e755698167ba88ff"""
+manifest_matches,"{""I"": 18, ""II"": 20, ""III"": 32, ""IV"": 64}"
+phase1,"{""conditions"": 43, ""max_error"": 0.0, ""metric_values"": 344, ""prediction_events"": 233720}"
+phase3,"{""conditions"": 135, ""max_error"": 5.551115123125783e-17, ""metric_values"": 2565, ""prediction_events"": 433964}"
+phase4,"{""conditions"": 112, ""max_error"": 2.7755575615628914e-17, ""metric_values"": 2128, ""prediction_events"": 694160}"
+blind_seal,"{""byte_hash_match"": true, ""limitations"": ""artifact seal does not prove wall-clock execution ordering independently; notebook code shows intended ordering"", ""rows"": 694160, ""score_and_decision_identity"": true, ""target_y_blank"": true}"
+membership,"{""inner_logged_conditions"": 66, ""inner_membership_limit"": ""inner hashes/zero-overlap logs verified as archived; exact inner assignment cannot be independently checked from Phase IV review alone without labels from raw data"", ""outer_conditions"": 22}"
+full_local_manifest,"{""not_in_review"": 304, ""present_verified"": 63, ""scope"": ""remaining cache paths not independently read"", ""total_entries"": 367}"
+contrasts,"{""accuracy_ci_positive"": 7, ""ap_superiority"": 10, ""bootstrap_draws_per_comparison"": 1000, ""holm_matches"": true, ""permutation_draws_per_comparison"": 999, ""primary_replayed"": 15, ""retrospective_deltas_replayed"": 20}"
+raw_data,"""recorded 7/7 exact table hashes and exact source ZIP; raw bytes not included in review; no independent raw-feature rebuild or model refit"""
+status,"""PASS_BOUNDED_EVIDENCE_AUDIT"""

@@ -1,0 +1,8 @@
+artifact,decision,traceability
+Raw OULAD seven tables,Not redistributed; obtain independently and verify exact table sizes and hashes,raw_source_manifest.csv
+"Row-level outcomes, predictions, split memberships and cache",Private evidence; no public release or student re-identification,archive fingerprints; metric and membership audits
+Four third-party original notebooks,Rights not verified; not redistributed,historical_scores.csv; phase II fingerprint table
+Unsupported subgroup rows,Excluded from subgroup result exports; n < 50 or positive count < 15,supported diagnostic rows retained
+Literature registry and reference section,Not included at request; no bibliography or citation boilerplate,Comparator roster and source-cell provenance remain
+Full-local caches and fitted weights,Not present in compact review; no independent retraining/weight replay claim,audit scope and cache coverage
+Phase I correction and Phase III controller notebooks,Original standalone controllers not present in authenticated lock; Phase III Python modules and phase I results retained,original execution folders must be retained privately

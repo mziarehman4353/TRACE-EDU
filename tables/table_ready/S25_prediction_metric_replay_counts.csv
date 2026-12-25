@@ -1,0 +1,4 @@
+phase,conditions,prediction_events,metric_values,max_error
+phase1,43,233720,344,0.0
+phase3,135,433964,2565,5.551115123125783e-17
+phase4,112,694160,2128,2.7755575615628914e-17

@@ -1,0 +1,1 @@
+Phase IV locked chronological evaluation. Read phase4_audit.json, frozen_protocol.json, primary_confirmatory_contrasts.csv, condition_registry.csv, retrospective_seed_deltas.csv and authenticated Phase III archive. No additional target-driven fitting. Chronological confirmation is not external validation. Public release requires privacy/license review.

@@ -1,0 +1,9 @@
+{
+  "status": "PASS_EXACT_TABLE_AUTHENTICATION",
+  "verified_tables": 7,
+  "source_digest": "b344faabbf728c2fec93913127813391d259b959aa283de715db51b2c0eaa81b",
+  "original_zip_byte_match": true,
+  "all_table_hashes_match": true,
+  "all_table_sizes_match": true,
+  "permanent_drive_cache": true
+}
